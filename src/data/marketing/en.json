@@ -1,0 +1,40 @@
+[
+  {
+    "id": "t1",
+    "icon": "Trees",
+    "title": "Our contribution to regional forest protection",
+    "content": "As a company, we take responsibility for the impact of our actions. This includes the conscious management of unavoidable emissions. Together with greenkeeper, we offset these emissions through the protection and long-term development of regional forests.\n\nOur commitment goes beyond classic compensation models. The forest areas we support in {{LOCATION}} are specifically promoted in their development into stable, climate-resilient mixed forests. At the same time, these forests are monitored via satellite and integrated into an automatic fire alarm system."
+  },
+  {
+    "id": "t2",
+    "icon": "Quote",
+    "title": "Taking responsibility where it matters",
+    "content": "For us, sustainability means taking responsibility where it has a real impact. That is why we offset our unavoidable emissions together with greenkeeper through the protection and development of regional forest areas.\n\nThe supported forests in the \"{{PROJECT_NAME}}\" project are preserved for the long term and specifically developed further. The focus is on measures that strengthen the stability and resilience of the forests."
+  },
+  {
+    "id": "t3",
+    "icon": "FileText",
+    "title": "Sustainability with a tangible connection",
+    "content": "We are convinced that sustainable action should begin where it is visible and comprehensible. For this reason, we offset our emissions together with greenkeeper by protecting regional forests.\n\nThese forests are not only preserved as carbon sinks but are actively managed and protected. Through satellite-based monitoring, the areas are integrated into an automatic fire alarm system."
+  },
+  {
+    "id": "t4",
+    "icon": "Droplets",
+    "title": "Regional forest and water protection",
+    "content": "Forests are much more than just carbon sinks. They are central habitats, natural water reservoirs, and an indispensable part of stable regional ecosystems.\n\nAs a company, we are consciously committed to the protection and long-term preservation of regional forests with the project \"{{PROJECT_NAME}}\". Our focus is on preserving natural structures, making forests more resilient, and sustainably securing their diverse ecological functions."
+  },
+  {
+    "id": "t5",
+    "icon": "Trees",
+    "title": "Protecting forests means securing livelihoods",
+    "content": "Forests are much more than just carbon sinks. They are central habitats, natural water reservoirs, and an indispensable part of stable ecosystems.\n\nAs a company, we take responsibility for these natural foundations of life. Together with greenkeeper, we offset our unavoidable emissions through the protection and long-term development of regional forests.\n\nOur focus is deliberately on the project \"{{PROJECT_NAME}}\" in our region, whose ecological impact is comprehensible and designed for the long term."
+  },
+  {
+    "id": "social_quote",
+    "icon": "Quote",
+    "title": "Social Media Statement",
+    "content": "The project \"{{PROJECT_NAME}}\" is our contribution to active climate protection. Through targeted reforestation and protective measures, we ensure biodiversity and create lasting value for future generations.",
+    "badge": "CLIMATE ACTION",
+    "verified": "VERIFIED"
+  }
+]

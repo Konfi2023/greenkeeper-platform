@@ -1,0 +1,40 @@
+[
+  {
+    "id": "t1",
+    "icon": "Trees",
+    "title": "Naš doprinos regionalnoj zaštiti šuma",
+    "content": "Kao kompanija preuzimamo odgovornost za uticaje našeg djelovanja. To uključuje i svjesno postupanje s neizbježnim emisijama. Zajedno s greenkeeperom kompenziramo te emisije kroz zaštitu i dugoročni razvoj regionalnih šuma.\n\nNaš angažman nadilazi klasične modele kompenzacije. Šumske površine koje podržavamo u {{LOCATION}} ciljano se potiču u svom razvoju u stabilne mješovite šume otporne na klimatske promjene. Istovremeno, te se šume satelitski nadziru i povezane su sa sistemom za automatski alarm u slučaju požara.\n\nOvim pristupom povezujemo zaštitu klime, zaštitu šuma i digitalnu odgovornost. Ne podržavamo samo očuvanje postojećih spremnika CO₂, već aktivno doprinosimo tome da te šume budu zaštićene, održavane i dugoročno sačuvane."
+  },
+  {
+    "id": "t2",
+    "icon": "Quote",
+    "title": "Preuzimanje odgovornosti tamo gdje djeluje",
+    "content": "Održivost za nas znači preuzimanje odgovornosti tamo gdje ona ima stvarni efekat. Zato naše neizbježne emisije kompenziramo zajedno s greenkeeperom kroz zaštitu i razvoj regionalnih šumskih površina.\n\nPodržane šume u projektu \"{{PROJECT_NAME}}\" dugoročno se čuvaju i ciljano razvijaju. U fokusu su mjere koje jačaju stabilnost i otpornost šuma.\n\nSaradnjom s greenkeeperom povezujemo zaštitu klime s aktivnom zaštitom šuma. Naš angažman je svjesno dugoročan i doprinosi očuvanju prirodnih staništa te njihovom osiguravanju za buduće generacije."
+  },
+  {
+    "id": "t3",
+    "icon": "FileText",
+    "title": "Održivost s konkretnom vezom",
+    "content": "Uvjereni smo da održivo djelovanje treba započeti tamo gdje je vidljivo i razumljivo. Iz tog razloga kompenziramo naše emisije zajedno s greenkeeperom kroz zaštitu regionalnih šuma.\n\nTe se šume ne čuvaju samo kao spremnici CO₂, već se aktivno prate i štite. Putem satelitskog nadzora površine su povezane s automatskim sistemom za dojavu požara. Tako se moderna zaštita klime povezuje s konkretnom zaštitom na licu mjesta.\n\nOvim pristupom stvaramo transparentnost i povjerenje. Naš doprinos zaštiti klime nije apstraktan, već čvrsto povezan sa stvarnim šumskim površinama kao što je \"{{PROJECT_NAME}}\"."
+  },
+  {
+    "id": "t4",
+    "icon": "Droplets",
+    "title": "Regionalna zaštita šuma i voda",
+    "content": "Šume su mnogo više od spremnika CO₂. One su središnja staništa, prirodni spremnici vode i neizostavan dio stabilnih regionalnih ekosistema.\n\nKao kompanija svjesno se angažujemo projektom \"{{PROJECT_NAME}}\" za zaštitu i dugoročno očuvanje regionalnih šuma. Naš fokus je na očuvanju prirodnih struktura, povećanju otpornosti šuma i trajnom osiguravanju njihovih raznolikih ekoloških funkcija.\n\nŠumske površine koje podržavamo satelitski se nadziru. U slučaju požara vlasnici šuma se odmah obavještavaju, tako da se može brzo reagovati i izbjeći veće štete za šumu, vodu i susjedna staništa."
+  },
+  {
+    "id": "t5",
+    "icon": "Trees",
+    "title": "Štititi šume znači osigurati temelje života",
+    "content": "Šume su mnogo više od spremnika CO₂. One su središnja staništa, prirodni spremnici vode i neizostavan dio stabilnih ekosistema.\n\nKao kompanija preuzimamo odgovornost za te prirodne temelje života. Zajedno s greenkeeperom kompenziramo naše neizbježne emisije kroz zaštitu i dugoročni razvoj regionalnih šuma.\n\nNaš fokus je pritom svjesno na projektu \"{{PROJECT_NAME}}\" u našoj regiji, čiji je ekološki učinak provjerljiv i trajan.\n\nZa nas održivost znači cjelovito promišljanje prirodnih sistema. Saradnjom s greenkeeperom dajemo aktivan doprinos zaštiti regionalnih šuma."
+  },
+  {
+    "id": "social_quote",
+    "icon": "Quote",
+    "title": "Izjava za društvene mreže",
+    "content": "Projekt \"{{name}}\" naš je doprinos aktivnoj zaštiti klime. Ciljanim pošumljavanjem i mjerama zaštite osiguravamo biodiverzitet i stvaramo trajne vrijednosti za buduće generacije.",
+    "badge": "ZAŠTITA KLIME",
+    "verified": "VERIFICIRANO"
+  }
+]

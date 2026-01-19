@@ -1,0 +1,40 @@
+[
+  {
+    "id": "t1",
+    "icon": "Trees",
+    "title": "Unser Beitrag zum regionalen Waldschutz",
+    "content": "Als Unternehmen übernehmen wir Verantwortung für die Auswirkungen unseres Handelns. Dazu gehört auch der bewusste Umgang mit unvermeidbaren Emissionen. Gemeinsam mit greenkeeper kompensieren wir diese Emissionen durch den Schutz und die langfristige Entwicklung regionaler Wälder.\n\nUnser Engagement geht dabei über klassische Kompensationsmodelle hinaus. Die von uns unterstützten Waldflächen in {{LOCATION}} werden gezielt in ihrer Entwicklung zu stabilen, klimaresilienten Mischwäldern gefördert. Gleichzeitig werden diese Wälder satellitengestützt überwacht und sind in ein automatisches Feueralarm-System eingebunden.\n\nMit diesem Ansatz verbinden wir Klimaschutz, Waldschutz und digitale Verantwortung. Wir unterstützen nicht nur den Erhalt bestehender CO₂-Speicher, sondern tragen aktiv dazu bei, dass diese Wälder geschützt, gepflegt und langfristig erhalten bleiben."
+  },
+  {
+    "id": "t2",
+    "icon": "Quote",
+    "title": "Verantwortung dort übernehmen, wo sie wirkt",
+    "content": "Nachhaltigkeit bedeutet für uns, Verantwortung dort zu übernehmen, wo sie eine reale Wirkung entfaltet. Deshalb kompensieren wir unsere unvermeidbaren Emissionen gemeinsam mit greenkeeper durch den Schutz und die Entwicklung regionaler Waldflächen.\n\nDie unterstützten Wälder im Projekt \"{{PROJECT_NAME}}\" werden langfristig erhalten und gezielt weiterentwickelt. Im Fokus stehen dabei Maßnahmen, die die Stabilität und Widerstandsfähigkeit der Wälder stärken.\n\nDurch die Zusammenarbeit mit greenkeeper verbinden wir Klimaschutz mit aktivem Waldschutz. Unser Engagement ist bewusst langfristig angelegt und trägt dazu bei, natürliche Lebensräume zu erhalten und für zukünftige Generationen zu sichern."
+  },
+  {
+    "id": "t3",
+    "icon": "FileText",
+    "title": "Nachhaltigkeit mit konkretem Bezug",
+    "content": "Wir sind überzeugt, dass nachhaltiges Handeln dort beginnen sollte, wo es sichtbar und nachvollziehbar ist. Aus diesem Grund kompensieren wir unsere Emissionen gemeinsam mit greenkeeper durch den Schutz regionaler Wälder.\n\nDiese Wälder werden nicht nur als CO₂-Speicher erhalten, sondern aktiv begleitet und geschützt. Durch satellitengestützte Überwachung sind die Flächen in ein automatisches Feueralarm-System eingebunden. So wird moderner Klimaschutz mit konkretem Schutz vor Ort verbunden.\n\nMit diesem Ansatz schaffen wir Transparenz und Vertrauen. Unser Beitrag zum Klimaschutz ist nicht abstrakt, sondern fest mit realen Waldflächen wie \"{{PROJECT_NAME}}\" verbunden."
+  },
+  {
+    "id": "t4",
+    "icon": "Droplets",
+    "title": "Regionaler Wald- und Wasserschutz",
+    "content": "Wälder sind weit mehr als CO₂-Speicher. Sie sind zentrale Lebensräume, natürliche Wasserspeicher und ein unverzichtbarer Bestandteil stabiler regionaler Ökosysteme.\n\nAls Unternehmen engagieren wir uns mit dem Projekt \"{{PROJECT_NAME}}\" bewusst für den Schutz und den langfristigen Erhalt regionaler Wälder. Unser Fokus liegt darauf, natürliche Strukturen zu bewahren, Wälder widerstandsfähiger zu machen und ihre vielfältigen ökologischen Funktionen nachhaltig zu sichern.\n\nDie von uns unterstützten Waldflächen werden satellitengestützt überwacht. Im Brandfall werden Waldbesitzer unmittelbar benachrichtigt, sodass schnell reagiert und größere Schäden für Wald, Wasser und angrenzende Lebensräume vermieden werden können."
+  },
+  {
+    "id": "t5",
+    "icon": "Trees",
+    "title": "Wälder schützen heißt Lebensgrundlagen sichern",
+    "content": "Wälder sind weit mehr als CO₂-Speicher. Sie sind zentrale Lebensräume, natürliche Wasserspeicher und ein unverzichtbarer Bestandteil stabiler Ökosysteme.\n\nAls Unternehmen übernehmen wir Verantwortung für diese natürlichen Lebensgrundlagen. Gemeinsam mit greenkeeper kompensieren wir unsere unvermeidbaren Emissionen durch den Schutz und die langfristige Entwicklung regionaler Wälder.\n\nUnser Fokus liegt dabei bewusst auf dem Projekt \"{{PROJECT_NAME}}\" in unserer Region, dessen ökologische Wirkung nachvollziehbar und dauerhaft angelegt ist.\n\nFür uns bedeutet Nachhaltigkeit, natürliche Systeme ganzheitlich zu denken. Durch die Zusammenarbeit mit greenkeeper leisten wir einen aktiven Beitrag zum Schutz regionaler Wälder."
+  },
+  {
+    "id": "social_quote",
+    "icon": "Quote",
+    "title": "Social Media Statement",
+    "content": "Das Projekt \"{{name}}\" ist unser Beitrag zum aktiven Klimaschutz. Durch gezielte Aufforstung und Schutzmaßnahmen sichern wir Biodiversität und schaffen dauerhafte Werte für kommende Generationen.",
+    "badge": "KLIMASCHUTZ",
+    "verified": "VERIFIZIERT"
+  }
+]

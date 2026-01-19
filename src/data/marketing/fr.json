@@ -1,0 +1,40 @@
+[
+  {
+    "id": "t1",
+    "icon": "Trees",
+    "title": "Notre contribution à la protection régionale des forêts",
+    "content": "En tant qu'entreprise, nous assumons la responsabilité de l'impact de nos actions. Cela inclut une gestion consciente des émissions inévitables. Avec greenkeeper, nous compensons ces émissions par la protection et le développement à long terme de forêts régionales.\n\nNotre engagement va au-delà des modèles de compensation classiques. Les surfaces forestières que nous soutenons à {{LOCATION}} sont encouragées de manière ciblée pour devenir des forêts mixtes stables et résilientes au climat. Parallèlement, ces forêts sont surveillées par satellite et intégrées à un système d'alarme incendie automatique.\n\nCette approche nous permet d'allier protection du climat, protection des forêts et responsabilité numérique. Nous ne soutenons pas seulement la préservation des puits de carbone existants, mais contribuons activement à ce que ces forêts soient protégées, entretenues et conservées durablement."
+  },
+  {
+    "id": "t2",
+    "icon": "Quote",
+    "title": "Prendre ses responsabilités là où cela compte",
+    "content": "Pour nous, la durabilité signifie prendre ses responsabilités là où elles ont un impact réel. C'est pourquoi nous compensons nos émissions inévitables avec greenkeeper par la protection et le développement de surfaces forestières régionales.\n\nLes forêts soutenues dans le cadre du projet \"{{PROJECT_NAME}}\" sont préservées à long terme et développées de manière ciblée. L'accent est mis sur des mesures qui renforcent la stabilité et la résistance des forêts.\n\nEn collaborant avec greenkeeper, nous associons la protection du climat à une protection active des forêts. Notre engagement est délibérément conçu sur le long terme et contribue à préserver les habitats naturels et à les garantir pour les générations futures."
+  },
+  {
+    "id": "t3",
+    "icon": "FileText",
+    "title": "La durabilité avec un lien concret",
+    "content": "Nous sommes convaincus qu'une action durable doit commencer là où elle est visible et compréhensible. C'est pourquoi nous compensons nos émissions avec greenkeeper par la protection de forêts régionales.\n\nCes forêts ne sont pas seulement préservées en tant que puits de CO₂, mais sont activement accompagnées et protégées. Grâce à la surveillance par satellite, les surfaces sont intégrées à un système d'alarme incendie automatique. Ainsi, la protection moderne du climat est liée à une protection concrète sur le terrain.\n\nCette approche crée de la transparence et de la confiance. Notre contribution à la protection du climat n'est pas abstraite, mais fermement liée à des surfaces forestières réelles comme \"{{PROJECT_NAME}}\"."
+  },
+  {
+    "id": "t4",
+    "icon": "Droplets",
+    "title": "Protection régionale des forêts et de l'eau",
+    "content": "Les forêts sont bien plus que des réservoirs de CO₂. Ce sont des habitats centraux, des réservoirs d'eau naturels et une composante indispensable d'écosystèmes régionaux stables.\n\nEn tant qu'entreprise, nous nous engageons consciemment avec le projet \"{{PROJECT_NAME}}\" pour la protection et la préservation à long terme des forêts régionales. Notre objectif est de préserver les structures naturelles, de rendre les forêts plus résistantes et d'assurer durablement leurs multiples fonctions écologiques.\n\nLes surfaces forestières que nous soutenons sont surveillées par satellite. En cas d'incendie, les propriétaires forestiers sont immédiatement informés, ce qui permet de réagir rapidement et d'éviter des dommages majeurs pour la forêt, l'eau et les habitats adjacents."
+  },
+  {
+    "id": "t5",
+    "icon": "Trees",
+    "title": "Protéger les forêts, c'est assurer les bases de la vie",
+    "content": "Les forêts sont bien plus que des réservoirs de CO₂. Ce sont des habitats centraux, des réservoirs d'eau naturels et une composante indispensable d'écosystèmes stables.\n\nEn tant qu'entreprise, nous assumons la responsabilité de ces bases naturelles de la vie. Avec greenkeeper, nous compensons nos émissions inévitables par la protection et le développement à long terme de forêts régionales.\n\nNous nous concentrons délibérément sur le projet \"{{PROJECT_NAME}}\" dans notre région, dont l'impact écologique est vérifiable et durable.\n\nPour nous, la durabilité signifie penser les systèmes naturels de manière globale. Grâce à la collaboration avec greenkeeper, nous apportons une contribution active à la protection des forêts régionales."
+  },
+  {
+    "id": "social_quote",
+    "icon": "Quote",
+    "title": "Déclaration Social Media",
+    "content": "Le projet \"{{name}}\" est notre contribution à la protection active du climat. Par un reboisement ciblé et des mesures de protection, nous assurons la biodiversité et créons des valeurs durables pour les générations futures.",
+    "badge": "PROTECTION DU CLIMAT",
+    "verified": "VÉRIFIÉ"
+  }
+]
